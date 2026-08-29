@@ -1,0 +1,34 @@
+[
+  {
+    "timestamp": "2026-08-29T16:26:37.615764+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.85,
+    "reviewer_id": "system_auto",
+    "decision": "auto_execute"
+  },
+  {
+    "timestamp": "2026-08-29T16:29:37.186574+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.85,
+    "reviewer_id": "operator_01",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-29T16:30:18.090573+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.85,
+    "reviewer_id": "operator_01",
+    "decision": "reject"
+  },
+  {
+    "timestamp": "2026-08-29T16:30:31.698430+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.85,
+    "reviewer_id": "operator_01",
+    "decision": "edit"
+  }
+]
